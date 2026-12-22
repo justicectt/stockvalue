@@ -2,7 +2,7 @@ var stock_data = {
   "dataTime": "2026/12/21",
   "updateTime": "2026/12/21",
   "previousTime": "2026/12/18",
-  "crawlTime": "2026-12-21 13:55:03",
+  "crawlTime": "2026-12-22 09:00:05",
   "displayTopN": 50,
   "nodes": [
     {
@@ -16,11 +16,11 @@ var stock_data = {
       "high": 2200.0,
       "low": 2145.0,
       "spread": 55.0,
-      "volume": 25754.0,
-      "volToday": 561.3065,
+      "volume": 25771.0,
+      "volToday": 561.6796,
       "volPrevious": 1041.9209,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2454",
@@ -33,11 +33,11 @@ var stock_data = {
       "high": 3865.0,
       "low": 3630.0,
       "spread": 235.0,
-      "volume": 8590.0,
-      "volToday": 324.8804,
+      "volume": 8596.0,
+      "volToday": 325.1102,
       "volPrevious": 352.2597,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3105",
@@ -50,11 +50,11 @@ var stock_data = {
       "high": 623.0,
       "low": 574.0,
       "spread": 49.0,
-      "volume": 32325.0,
-      "volToday": 190.2552,
+      "volume": 32375.0,
+      "volToday": 190.5447,
       "volPrevious": 386.1313,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3661",
@@ -67,11 +67,11 @@ var stock_data = {
       "high": 4800.0,
       "low": 4625.0,
       "spread": 175.0,
-      "volume": 3840.0,
-      "volToday": 181.3049,
+      "volume": 3841.0,
+      "volToday": 181.3518,
       "volPrevious": 215.438,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "1303",
@@ -84,11 +84,11 @@ var stock_data = {
       "high": 210.0,
       "low": 199.0,
       "spread": 11.0,
-      "volume": 89474.0,
-      "volToday": 180.8735,
+      "volume": 89553.0,
+      "volToday": 181.0323,
       "volPrevious": 246.6163,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3037",
@@ -101,11 +101,11 @@ var stock_data = {
       "high": 665.0,
       "low": 621.0,
       "spread": 44.0,
-      "volume": 27919.0,
-      "volToday": 179.6733,
+      "volume": 27938.0,
+      "volToday": 179.797,
       "volPrevious": 306.7699,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2464",
@@ -118,11 +118,11 @@ var stock_data = {
       "high": 210.0,
       "low": 191.0,
       "spread": 19.0,
-      "volume": 74985.0,
-      "volToday": 150.1729,
+      "volume": 75047.0,
+      "volToday": 150.2941,
       "volPrevious": 83.219,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3443",
@@ -135,11 +135,11 @@ var stock_data = {
       "high": 7105.0,
       "low": 6730.0,
       "spread": 375.0,
-      "volume": 2132.0,
-      "volToday": 146.9265,
+      "volume": 2135.0,
+      "volToday": 147.1305,
       "volPrevious": 185.284,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2308",
@@ -152,11 +152,11 @@ var stock_data = {
       "high": 1125.0,
       "low": 1065.0,
       "spread": 60.0,
-      "volume": 12708.0,
-      "volToday": 140.5382,
+      "volume": 12728.0,
+      "volToday": 140.7602,
       "volPrevious": 149.7543,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "6669",
@@ -169,11 +169,11 @@ var stock_data = {
       "high": 1685.0,
       "low": 1590.0,
       "spread": 95.0,
-      "volume": 8026.0,
-      "volToday": 133.2027,
+      "volume": 8036.0,
+      "volToday": 133.3702,
       "volPrevious": 182.0535,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2891",
@@ -186,11 +186,11 @@ var stock_data = {
       "high": 57.4,
       "low": 53.6,
       "spread": 3.8,
-      "volume": 238738.0,
-      "volToday": 133.0258,
+      "volume": 238760.0,
+      "volToday": 133.038,
       "volPrevious": 186.2344,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "6285",
@@ -203,11 +203,11 @@ var stock_data = {
       "high": 277.0,
       "low": 266.5,
       "spread": 10.5,
-      "volume": 47756.0,
-      "volToday": 131.5059,
+      "volume": 47762.0,
+      "volToday": 131.5225,
       "volPrevious": 157.3644,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2408",
@@ -220,11 +220,11 @@ var stock_data = {
       "high": 304.5,
       "low": 288.0,
       "spread": 16.5,
-      "volume": 43031.0,
-      "volToday": 127.807,
+      "volume": 43051.0,
+      "volToday": 127.8669,
       "volPrevious": 229.012,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2345",
@@ -237,11 +237,11 @@ var stock_data = {
       "high": 1850.0,
       "low": 1730.0,
       "spread": 120.0,
-      "volume": 5793.0,
-      "volToday": 104.737,
+      "volume": 5796.0,
+      "volToday": 104.7922,
       "volPrevious": 129.398,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "6213",
@@ -254,11 +254,11 @@ var stock_data = {
       "high": 488.0,
       "low": 448.0,
       "spread": 40.0,
-      "volume": 22579.0,
-      "volToday": 104.2309,
+      "volume": 22619.0,
+      "volToday": 104.4143,
       "volPrevious": 192.2686,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2383",
@@ -271,11 +271,11 @@ var stock_data = {
       "high": 3920.0,
       "low": 3660.0,
       "spread": 260.0,
-      "volume": 2583.0,
-      "volToday": 96.912,
+      "volume": 2584.0,
+      "volToday": 96.9492,
       "volPrevious": 171.0896,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3711",
@@ -288,11 +288,11 @@ var stock_data = {
       "high": 555.0,
       "low": 536.0,
       "spread": 19.0,
-      "volume": 17221.0,
-      "volToday": 94.3783,
+      "volume": 17241.0,
+      "volToday": 94.4879,
       "volPrevious": 167.1106,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2313",
@@ -305,33 +305,16 @@ var stock_data = {
       "high": 195.0,
       "low": 179.0,
       "spread": 16.0,
-      "volume": 50519.0,
-      "volToday": 92.6762,
+      "volume": 50584.0,
+      "volToday": 92.7932,
       "volPrevious": 133.6705,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
-    },
-    {
-      "id": "2049",
-      "name": "上銀",
-      "rank": 19,
-      "market": "上市",
-      "price": 382.5,
-      "price_change": 34.5,
-      "price_change_pct": 9.91,
-      "high": 382.5,
-      "low": 350.0,
-      "spread": 32.5,
-      "volume": 24350.0,
-      "volToday": 90.985,
-      "volPrevious": 72.5451,
-      "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3189",
       "name": "景碩",
-      "rank": 20,
+      "rank": 19,
       "market": "上市",
       "price": 431.0,
       "price_change": 20.0,
@@ -339,11 +322,28 @@ var stock_data = {
       "high": 434.5,
       "low": 406.0,
       "spread": 28.5,
-      "volume": 21615.0,
-      "volToday": 90.9782,
+      "volume": 21634.0,
+      "volToday": 91.0601,
       "volPrevious": 178.7955,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
+    },
+    {
+      "id": "2049",
+      "name": "上銀",
+      "rank": 20,
+      "market": "上市",
+      "price": 382.5,
+      "price_change": 34.5,
+      "price_change_pct": 9.91,
+      "high": 382.5,
+      "low": 350.0,
+      "spread": 32.5,
+      "volume": 24363.0,
+      "volToday": 91.0347,
+      "volPrevious": 72.5451,
+      "isNew": false,
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2368",
@@ -356,11 +356,11 @@ var stock_data = {
       "high": 710.0,
       "low": 650.0,
       "spread": 60.0,
-      "volume": 13374.0,
-      "volToday": 89.2993,
+      "volume": 13401.0,
+      "volToday": 89.4785,
       "volPrevious": 131.3773,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2395",
@@ -377,7 +377,7 @@ var stock_data = {
       "volToday": 88.6474,
       "volPrevious": 76.5806,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3653",
@@ -390,11 +390,11 @@ var stock_data = {
       "high": 5650.0,
       "low": 5160.0,
       "spread": 490.0,
-      "volume": 1472.0,
-      "volToday": 78.047,
+      "volume": 1474.0,
+      "volToday": 78.1514,
       "volPrevious": 114.9202,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "6223",
@@ -407,11 +407,11 @@ var stock_data = {
       "high": 3740.0,
       "low": 3445.0,
       "spread": 295.0,
-      "volume": 2122.0,
-      "volToday": 75.0423,
+      "volume": 2125.0,
+      "volToday": 75.1462,
       "volPrevious": 53.9629,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2303",
@@ -424,11 +424,11 @@ var stock_data = {
       "high": 88.6,
       "low": 85.6,
       "spread": 3.0,
-      "volume": 85299.0,
-      "volToday": 74.8703,
+      "volume": 85516.0,
+      "volToday": 75.0626,
       "volPrevious": 110.3814,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2880",
@@ -441,11 +441,11 @@ var stock_data = {
       "high": 36.9,
       "low": 35.65,
       "spread": 1.25,
-      "volume": 207646.0,
-      "volToday": 74.7801,
+      "volume": 207691.0,
+      "volToday": 74.7963,
       "volPrevious": 65.0441,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2317",
@@ -458,11 +458,11 @@ var stock_data = {
       "high": 228.0,
       "low": 220.0,
       "spread": 8.0,
-      "volume": 32640.0,
-      "volToday": 73.5513,
+      "volume": 32659.0,
+      "volToday": 73.5946,
       "volPrevious": 115.1575,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3081",
@@ -475,11 +475,11 @@ var stock_data = {
       "high": 1600.0,
       "low": 1470.0,
       "spread": 130.0,
-      "volume": 4727.0,
-      "volToday": 73.4579,
+      "volume": 4731.0,
+      "volToday": 73.5211,
       "volPrevious": 101.3411,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2327",
@@ -492,11 +492,11 @@ var stock_data = {
       "high": 356.0,
       "low": 346.0,
       "spread": 10.0,
-      "volume": 20174.0,
-      "volToday": 71.0469,
+      "volume": 20211.0,
+      "volToday": 71.1782,
       "volPrevious": 135.3036,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2379",
@@ -513,7 +513,7 @@ var stock_data = {
       "volToday": 70.4749,
       "volPrevious": 60.8871,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2344",
@@ -526,11 +526,11 @@ var stock_data = {
       "high": 105.5,
       "low": 100.0,
       "spread": 5.5,
-      "volume": 66784.0,
-      "volToday": 68.7833,
+      "volume": 66924.0,
+      "volToday": 68.9282,
       "volPrevious": 125.0627,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2382",
@@ -543,11 +543,11 @@ var stock_data = {
       "high": 290.0,
       "low": 280.0,
       "spread": 10.0,
-      "volume": 22596.0,
-      "volToday": 64.7292,
+      "volume": 22609.0,
+      "volToday": 64.7663,
       "volPrevious": 120.7507,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3529",
@@ -564,7 +564,7 @@ var stock_data = {
       "volToday": 64.6572,
       "volPrevious": 28.2223,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2886",
@@ -577,11 +577,11 @@ var stock_data = {
       "high": 45.25,
       "low": 44.25,
       "spread": 1.0,
-      "volume": 135047.0,
-      "volToday": 60.1392,
+      "volume": 135050.0,
+      "volToday": 60.1405,
       "volPrevious": 61.6931,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "4958",
@@ -594,11 +594,11 @@ var stock_data = {
       "high": 304.5,
       "low": 292.0,
       "spread": 12.5,
-      "volume": 20090.0,
-      "volToday": 59.6143,
+      "volume": 20123.0,
+      "volToday": 59.7117,
       "volPrevious": 93.6367,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3017",
@@ -611,11 +611,11 @@ var stock_data = {
       "high": 2575.0,
       "low": 2445.0,
       "spread": 130.0,
-      "volume": 2248.0,
-      "volToday": 56.2466,
+      "volume": 2252.0,
+      "volToday": 56.346,
       "volPrevious": 102.666,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2359",
@@ -628,11 +628,11 @@ var stock_data = {
       "high": 123.0,
       "low": 114.5,
       "spread": 8.5,
-      "volume": 46516.0,
-      "volToday": 55.2736,
+      "volume": 46596.0,
+      "volToday": 55.3696,
       "volPrevious": 17.4537,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "8996",
@@ -645,11 +645,11 @@ var stock_data = {
       "high": 1410.0,
       "low": 1325.0,
       "spread": 85.0,
-      "volume": 3939.0,
-      "volToday": 53.8091,
+      "volume": 3949.0,
+      "volToday": 53.9486,
       "volPrevious": 78.405,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "4576",
@@ -662,11 +662,11 @@ var stock_data = {
       "high": 316.5,
       "low": 296.0,
       "spread": 20.5,
-      "volume": 17160.0,
-      "volToday": 52.9537,
+      "volume": 17184.0,
+      "volToday": 53.0283,
       "volPrevious": 19.5465,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "1802",
@@ -679,11 +679,11 @@ var stock_data = {
       "high": 55.2,
       "low": 53.2,
       "spread": 2.0,
-      "volume": 95290.0,
-      "volToday": 51.5371,
+      "volume": 95516.0,
+      "volToday": 51.6591,
       "volPrevious": 139.0565,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3260",
@@ -696,11 +696,11 @@ var stock_data = {
       "high": 329.5,
       "low": 306.0,
       "spread": 23.5,
-      "volume": 15365.0,
-      "volToday": 49.088,
+      "volume": 15383.0,
+      "volToday": 49.1473,
       "volPrevious": 55.7713,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3036",
@@ -713,16 +713,33 @@ var stock_data = {
       "high": 194.0,
       "low": 182.5,
       "spread": 11.5,
-      "volume": 25851.0,
-      "volToday": 48.4985,
+      "volume": 25866.0,
+      "volToday": 48.5267,
       "volPrevious": 66.3088,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
+    },
+    {
+      "id": "6488",
+      "name": "環球晶",
+      "rank": 43,
+      "market": "上櫃",
+      "price": 569.0,
+      "price_change": 40.0,
+      "price_change_pct": 7.56,
+      "high": 580.0,
+      "low": 516.0,
+      "spread": 64.0,
+      "volume": 8587.0,
+      "volToday": 47.3216,
+      "volPrevious": 55.0384,
+      "isNew": false,
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "5274",
       "name": "信驊",
-      "rank": 43,
+      "rank": 44,
       "market": "上櫃",
       "price": 11885.0,
       "price_change": -555.0,
@@ -734,24 +751,7 @@ var stock_data = {
       "volToday": 47.308,
       "volPrevious": 81.7063,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
-    },
-    {
-      "id": "6488",
-      "name": "環球晶",
-      "rank": 44,
-      "market": "上櫃",
-      "price": 569.0,
-      "price_change": 40.0,
-      "price_change_pct": 7.56,
-      "high": 580.0,
-      "low": 516.0,
-      "spread": 64.0,
-      "volume": 8565.0,
-      "volToday": 47.1964,
-      "volPrevious": 55.0384,
-      "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3324",
@@ -764,11 +764,11 @@ var stock_data = {
       "high": 935.0,
       "low": 887.0,
       "spread": 48.0,
-      "volume": 4825.0,
-      "volToday": 43.9486,
+      "volume": 4828.0,
+      "volToday": 43.976,
       "volPrevious": 51.9783,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3008",
@@ -781,11 +781,11 @@ var stock_data = {
       "high": 4305.0,
       "low": 4115.0,
       "spread": 190.0,
-      "volume": 985.0,
-      "volToday": 41.5859,
+      "volume": 987.0,
+      "volToday": 41.6704,
       "volPrevious": 80.0584,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "7750",
@@ -798,11 +798,11 @@ var stock_data = {
       "high": 1740.0,
       "low": 1575.0,
       "spread": 165.0,
-      "volume": 2415.0,
-      "volToday": 39.8669,
+      "volume": 2416.0,
+      "volToday": 39.8832,
       "volPrevious": 61.1978,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2881",
@@ -815,11 +815,11 @@ var stock_data = {
       "high": 131.5,
       "low": 127.0,
       "spread": 4.5,
-      "volume": 29681.0,
-      "volToday": 38.3709,
+      "volume": 29695.0,
+      "volToday": 38.3891,
       "volPrevious": 48.0646,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "3491",
@@ -832,11 +832,11 @@ var stock_data = {
       "high": 1680.0,
       "low": 1580.0,
       "spread": 100.0,
-      "volume": 2363.0,
-      "volToday": 38.2868,
+      "volume": 2366.0,
+      "volToday": 38.3348,
       "volPrevious": 53.1452,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     },
     {
       "id": "2451",
@@ -849,11 +849,11 @@ var stock_data = {
       "high": 286.0,
       "low": 258.5,
       "spread": 27.5,
-      "volume": 13705.0,
-      "volToday": 38.0992,
+      "volume": 13711.0,
+      "volToday": 38.1161,
       "volPrevious": 29.3392,
       "isNew": false,
-      "last_update": "2026-12-21 13:55:03"
+      "last_update": "2026-12-22 09:00:04"
     }
   ]
 };
