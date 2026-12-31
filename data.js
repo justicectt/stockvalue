@@ -2,7 +2,7 @@ var stock_data = {
   "dataTime": "2026/12/31",
   "updateTime": "2026/12/31",
   "previousTime": "2026/12/30",
-  "crawlTime": "2026-12-31 13:25:05",
+  "crawlTime": "2026-12-31 13:30:03",
   "displayTopN": 50,
   "nodes": [
     {
@@ -20,7 +20,7 @@ var stock_data = {
       "volToday": 253.2283,
       "volPrevious": 318.8757,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "3037",
@@ -37,24 +37,24 @@ var stock_data = {
       "volToday": 182.8775,
       "volPrevious": 261.4163,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "1303",
       "name": "南亞",
       "rank": 3,
       "market": "上市",
-      "price": 181.5,
-      "price_change": -12.5,
-      "price_change_pct": -6.44,
+      "price": 181.0,
+      "price_change": -13.0,
+      "price_change_pct": -6.7,
       "high": 186.5,
       "low": 178.0,
       "spread": 8.5,
-      "volume": 82244.0,
-      "volToday": 149.3444,
+      "volume": 82251.0,
+      "volToday": 149.357,
       "volPrevious": 85.292,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "3105",
@@ -71,7 +71,7 @@ var stock_data = {
       "volToday": 136.2113,
       "volPrevious": 153.5555,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "8299",
@@ -88,7 +88,7 @@ var stock_data = {
       "volToday": 133.186,
       "volPrevious": 69.8957,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2464",
@@ -105,24 +105,24 @@ var stock_data = {
       "volToday": 122.6578,
       "volPrevious": 106.2499,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "6488",
       "name": "環球晶",
       "rank": 7,
       "market": "上櫃",
-      "price": 607.0,
-      "price_change": 36.0,
-      "price_change_pct": 6.3,
+      "price": 606.0,
+      "price_change": 35.0,
+      "price_change_pct": 6.13,
       "high": 628.0,
       "low": 567.0,
       "spread": 61.0,
-      "volume": 19875.0,
-      "volToday": 120.9749,
+      "volume": 19876.0,
+      "volToday": 120.981,
       "volPrevious": 134.7397,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "6285",
@@ -139,7 +139,7 @@ var stock_data = {
       "volToday": 120.4249,
       "volPrevious": 98.701,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2454",
@@ -156,7 +156,7 @@ var stock_data = {
       "volToday": 116.0609,
       "volPrevious": 114.1224,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "5212",
@@ -207,7 +207,7 @@ var stock_data = {
       "volToday": 97.9406,
       "volPrevious": 34.9796,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2254",
@@ -241,7 +241,7 @@ var stock_data = {
       "volToday": 88.554,
       "volPrevious": 71.4984,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2049",
@@ -258,7 +258,7 @@ var stock_data = {
       "volToday": 76.2656,
       "volPrevious": 29.3773,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "3029",
@@ -275,7 +275,7 @@ var stock_data = {
       "volToday": 70.2584,
       "volPrevious": 50.4986,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "8033",
@@ -326,24 +326,24 @@ var stock_data = {
       "volToday": 70.2193,
       "volPrevious": 98.6377,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "3189",
       "name": "景碩",
       "rank": 15,
       "market": "上市",
-      "price": 394.0,
-      "price_change": -1.5,
-      "price_change_pct": -0.38,
+      "price": 394.5,
+      "price_change": -1.0,
+      "price_change_pct": -0.25,
       "high": 404.5,
       "low": 377.0,
       "spread": 27.5,
-      "volume": 17458.0,
-      "volToday": 68.7111,
+      "volume": 17459.0,
+      "volToday": 68.715,
       "volPrevious": 83.1544,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "3661",
@@ -360,7 +360,7 @@ var stock_data = {
       "volToday": 64.265,
       "volPrevious": 78.1942,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2308",
@@ -377,7 +377,7 @@ var stock_data = {
       "volToday": 62.7717,
       "volPrevious": 75.7883,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2324",
@@ -411,7 +411,7 @@ var stock_data = {
       "volToday": 56.7,
       "volPrevious": 70.0807,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "4541",
@@ -441,11 +441,11 @@ var stock_data = {
       "high": 424.0,
       "low": 398.0,
       "spread": 26.0,
-      "volume": 13663.0,
-      "volToday": 56.023,
+      "volume": 13664.0,
+      "volToday": 56.027,
       "volPrevious": 17.3335,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "6789",
@@ -496,7 +496,7 @@ var stock_data = {
       "volToday": 55.793,
       "volPrevious": 37.196,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "3017",
@@ -513,7 +513,7 @@ var stock_data = {
       "volToday": 54.7352,
       "volPrevious": 50.1389,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "8227",
@@ -564,7 +564,7 @@ var stock_data = {
       "volToday": 53.3028,
       "volPrevious": 86.621,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2408",
@@ -581,7 +581,7 @@ var stock_data = {
       "volToday": 52.6043,
       "volPrevious": 74.2291,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "3689",
@@ -632,7 +632,7 @@ var stock_data = {
       "volToday": 52.3221,
       "volPrevious": 32.6416,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2368",
@@ -649,7 +649,7 @@ var stock_data = {
       "volToday": 51.5075,
       "volPrevious": 44.5976,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "6207",
@@ -683,7 +683,7 @@ var stock_data = {
       "volToday": 48.5084,
       "volPrevious": 0,
       "isNew": true,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "6605",
@@ -717,7 +717,7 @@ var stock_data = {
       "volToday": 48.4211,
       "volPrevious": 65.6642,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "6152",
@@ -768,24 +768,24 @@ var stock_data = {
       "volToday": 47.6253,
       "volPrevious": 0,
       "isNew": true,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "2881",
       "name": "富邦金",
       "rank": 29,
       "market": "上市",
-      "price": 127.0,
-      "price_change": -1.0,
-      "price_change_pct": -0.78,
+      "price": 126.5,
+      "price_change": -1.5,
+      "price_change_pct": -1.17,
       "high": 129.0,
       "low": 124.5,
       "spread": 4.5,
-      "volume": 36685.0,
-      "volToday": 46.7431,
+      "volume": 36686.0,
+      "volToday": 46.7444,
       "volPrevious": 0,
       "isNew": true,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "7881",
@@ -819,7 +819,7 @@ var stock_data = {
       "volToday": 46.646,
       "volPrevious": 54.5738,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     },
     {
       "id": "6599",
@@ -849,11 +849,11 @@ var stock_data = {
       "high": 186.5,
       "low": 177.0,
       "spread": 9.5,
-      "volume": 25120.0,
-      "volToday": 45.8218,
+      "volume": 25125.0,
+      "volToday": 45.831,
       "volPrevious": 61.4697,
       "isNew": false,
-      "last_update": "2026-12-31 13:25:05"
+      "last_update": "2026-12-31 13:30:03"
     }
   ]
 };
